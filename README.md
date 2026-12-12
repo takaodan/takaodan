@@ -25,6 +25,6 @@ AIとWebを使った個人プロジェクトを開発中です。
 ![公開リポジトリの言語別コード量](https://github-readme-stats.vercel.app/api/top-langs/?username=takaodan&layout=compact&langs_count=6&theme=transparent&hide_border=true&title_color=6886cb)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/takaodan/takaodan/output/pacman-contribution-graph-dark.svg">
-  <img alt="この一年のGitHubの活動履歴を進むパックマン" src="https://raw.githubusercontent.com/takaodan/takaodan/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/takaodan/takaodan/output/pacman-contribution-graph-dark.svg?v=2">
+  <img alt="この一年のGitHubの活動履歴を進むパックマン" src="https://raw.githubusercontent.com/takaodan/takaodan/output/pacman-contribution-graph.svg?v=2">
 </picture>
