@@ -1,6 +1,6 @@
 # takaodan
 
-AIとWebを使った個人プロジェクトを開発中です。
+Software Engineer | Ex-Yahoo! JAPAN. Building with cloud-native, Docker & AI.
 
 ![開発中](https://img.shields.io/badge/status-in%20development-334155?style=flat-square&labelColor=182132)
 
